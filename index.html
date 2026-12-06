@@ -16,6 +16,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/sudin.webp" imagesrcset="assets/sudin-520.webp 520w, assets/sudin.webp 960w" imagesizes="(max-width:860px) 92vw, 440px" type="image/webp">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Sudin Neupane","jobTitle":"Finance Officer","worksFor":{"@type":"Organization","name":"NB Group"},"address":{"@type":"PostalAddress","addressLocality":"Kathmandu","addressCountry":"NP"},"url":"https://www.neupanesudin.com.np/","sameAs":["https://www.linkedin.com/in/sudin-neupane/","https://thefinanceaftermath.com/"]}
@@ -198,7 +199,7 @@ h2 em{font-style:italic;color:var(--green)}
 .pillar h3 .num{font-size:.75rem;color:var(--brass-2)}
 .pillar p{margin:0;color:var(--night-muted);font-size:.93rem;line-height:1.6}
 .pillar p b{color:var(--night-text);font-weight:500}
-.am-also{margin-top:clamp(3rem,6vw,5rem);padding:1.6rem 1.8rem;border:1px solid var(--night-rule);border-radius:10px;display:grid;grid-template-columns:auto 1fr;gap:1.5rem 2.5rem;align-items:center}
+.am-also{margin-top:clamp(3rem,6vw,5rem);padding:1.6rem 1.8rem;border:1px solid var(--night-rule);background:rgba(10,30,25,.6);border-radius:10px;display:grid;grid-template-columns:auto 1fr;gap:1.5rem 2.5rem;align-items:center}
 .am-also h4{margin:0;font-family:var(--serif);font-weight:400;font-size:1.2rem;color:var(--night-text)}
 .am-also h4 small{display:block;font-family:var(--mono);font-size:.72rem;color:var(--night-muted);margin-top:.25rem}
 .am-also p{margin:0;color:var(--night-muted);font-size:.93rem}
@@ -335,58 +336,64 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
 .ars-head{display:grid;grid-template-columns:1fr 1.2fr;gap:2rem;align-items:end;margin-bottom:clamp(2rem,4vw,3.5rem)}
 .ars-head h3{font-family:var(--serif);font-weight:300;font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;letter-spacing:-.025em;margin:0;color:var(--night-text)}
 .ars-head h3 em{color:var(--brass-2)}
-.ars-head p{margin:0;color:var(--night-muted);max-width:50ch}
-.ars-body{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
-.wheel{position:relative;width:100%;max-width:560px;justify-self:center;aspect-ratio:1}
-.wheel svg{width:100%;height:100%;overflow:visible;display:block}
-.w-orbit{stroke:rgba(241,235,221,.18);stroke-dasharray:1 7;transform-box:fill-box;transform-origin:center;animation:spin 90s linear infinite}
-.w-ticks line{stroke:rgba(241,235,221,.22)}
-.w-ticks line.lg{stroke:rgba(230,200,147,.55)}
-@keyframes spin{to{transform:rotate(360deg)}}
-.seg-g{cursor:pointer;outline:none;transform:translate(0,0);transition:transform .5s var(--ease)}
-.seg-g path{fill:rgba(241,235,221,.05);stroke:rgba(241,235,221,.16);stroke-width:1;transition:fill .4s var(--ease),stroke .4s var(--ease)}
-.seg-g .s-code{font-family:var(--mono);font-size:13px;letter-spacing:.06em;fill:var(--night-text);text-anchor:middle;transition:fill .3s}
-.seg-g .s-cnt{font-family:var(--serif);font-size:12px;fill:var(--night-muted);text-anchor:middle;transition:fill .3s}
-.seg-g:hover,.seg-g:focus-visible,.seg-g.on{transform:translate(var(--dx),var(--dy))}
-.seg-g:hover path,.seg-g:focus-visible path{fill:rgba(241,235,221,.13);stroke:rgba(230,200,147,.6)}
-.seg-g.on path{fill:url(#wSel);stroke:#F1DDB5}
-.seg-g.on .s-code{fill:#0F2A23;font-weight:500}.seg-g.on .s-cnt{fill:#2D3B33}
-.w-ptr{transition:transform .9s var(--ease)}
-.hub{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--night-text);font-family:var(--sans)}
-.hub-code{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--brass-2)}
-.hub-num{font-family:var(--serif);font-weight:300;font-size:50px;line-height:1;margin:.15rem 0 .2rem;letter-spacing:-.03em}
-.hub-title{font-family:var(--serif);font-size:14px;line-height:1.25;color:var(--night-muted);max-width:150px}
-.hub>*{transition:opacity .25s var(--ease),transform .35s var(--ease)}
-.hub.swap>*{opacity:0;transform:translateY(6px)}
-.dossier{background:rgba(9,28,23,.55);border:1px solid var(--night-rule);border-radius:14px;padding:clamp(1.4rem,2.6vw,2.2rem);min-height:460px;display:flex;flex-direction:column;box-shadow:0 40px 80px -50px rgba(0,0,0,.8);position:relative;overflow:hidden}
-.dossier::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--brass-2),transparent);transform:scaleX(var(--k,0));transition:transform .8s var(--ease)}
-.dos-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.2rem}
+.ars-head p{margin:0;color:var(--night-muted);max-width:52ch}
+.ars-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.wheel{position:relative;width:100%;max-width:560px;justify-self:center;aspect-ratio:1;contain:layout paint;-webkit-tap-highlight-color:transparent}
+.wheel svg{width:100%;height:100%;overflow:visible;display:block;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.w-orbit{stroke:rgba(241,235,221,.2);stroke-dasharray:1 7}
+.w-ticks line{stroke:rgba(241,235,221,.2)}
+.w-ticks line.lg{stroke:rgba(230,200,147,.6)}
+.seg-p{fill:rgba(241,235,221,.045);stroke:rgba(241,235,221,.14);stroke-width:1;cursor:pointer;transition:fill .25s ease,stroke .25s ease;outline:none}
+.seg-p.hov,.seg-p:focus-visible{fill:rgba(241,235,221,.12);stroke:rgba(240,215,166,.55)}
+#wLabels{pointer-events:none}
+.s-code{font-family:var(--mono);font-size:13px;letter-spacing:.06em;fill:var(--night-text);text-anchor:middle;transition:fill .35s ease}
+.s-cnt{font-family:var(--serif);font-size:12.5px;fill:var(--night-muted);text-anchor:middle;transition:fill .35s ease}
+.lab.on .s-code{fill:#0F2A23;font-weight:500}.lab.on .s-cnt{fill:#3A4A40}
+.w-ptr{transition:transform .75s cubic-bezier(.22,1,.36,1);will-change:transform}
+.hub{pointer-events:none}
+.hub text{text-anchor:middle}
+.hub-code{font-family:var(--mono);font-size:11px;letter-spacing:.14em;fill:var(--brass-2)}
+.hub-num{font-family:var(--serif);font-weight:300;font-size:52px;letter-spacing:-1.5px;fill:var(--night-text)}
+.hub-title{font-family:var(--serif);font-size:14px;fill:var(--night-muted)}
+.dossier{background:linear-gradient(180deg,rgba(18,48,40,.92),rgba(10,30,25,.92));border:1px solid var(--night-rule);border-radius:14px;padding:clamp(1.3rem,2.4vw,2rem);display:flex;flex-direction:column;box-shadow:0 40px 80px -50px rgba(0,0,0,.8),inset 0 1px 0 rgba(241,235,221,.06);position:relative;overflow:hidden}
+.dossier::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--brass-2),transparent)}
+.dos-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
 .dos-code{font-family:var(--mono);font-size:.75rem;letter-spacing:.1em;color:#0F2A23;background:var(--brass-2);border-radius:4px;padding:.25rem .55rem}
 .dos-idx{font-size:.75rem;color:var(--night-muted)}
-.dossier h4{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,2.6vw,2.2rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 .7rem;color:var(--night-text)}
-.dossier>p{margin:0 0 1.1rem;color:var(--night-muted);font-size:.95rem;line-height:1.6}
-.dos-chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.4rem}
-.dos-chips span{font-size:.75rem;color:var(--night-text);border:1px solid var(--night-rule);border-radius:99px;padding:.25rem .65rem}
-.dos-files{display:grid;gap:.55rem;margin-bottom:1.4rem}
-.file{display:grid;grid-template-columns:auto 1fr auto;gap:.9rem;align-items:center;padding:.85rem 1rem;border:1px solid var(--night-rule);border-radius:8px;background:rgba(241,235,221,.03);opacity:0;transform:translateX(14px);animation:fileIn .6s var(--ease) forwards;animation-delay:calc(var(--i)*70ms);transition:background .3s,border-color .3s}
-.file:hover{background:rgba(241,235,221,.07);border-color:rgba(230,200,147,.45)}
-@keyframes fileIn{to{opacity:1;transform:none}}
-.file .fi{font-family:var(--mono);font-size:.7rem;color:var(--brass-2)}
-.file b{display:block;font-family:var(--serif);font-weight:400;font-size:1.08rem;color:var(--night-text);line-height:1.2}
-.file small{display:block;font-size:.8rem;color:var(--night-muted);margin-top:.15rem;line-height:1.4}
-.file .tag{font-family:var(--mono);font-size:.66rem;letter-spacing:.04em;color:var(--night-muted);border:1px solid var(--night-rule);border-radius:4px;padding:.2rem .45rem;white-space:nowrap}
-.file.more{opacity:.0;border-style:dashed}
-.dos-nav{margin-top:auto;display:flex;align-items:center;gap:1rem;padding-top:1rem;border-top:1px solid var(--night-rule)}
-.dos-nav button{width:40px;height:40px;border-radius:50%;border:1px solid var(--night-rule);background:transparent;color:var(--night-text);cursor:pointer;font-size:1rem;transition:background .3s,border-color .3s,transform .2s}
+.dossier h4{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,2.4vw,2.1rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 .6rem;color:var(--night-text)}
+.dos-body>p{margin:0 0 1.1rem;color:var(--night-muted);font-size:.93rem;line-height:1.6;min-height:3.2em}
+.dos-files{display:grid;gap:.45rem;align-content:start;height:318px;overflow-y:auto;overscroll-behavior:contain;padding-right:4px;margin-right:-4px;scrollbar-width:thin;scrollbar-color:var(--night-rule) transparent;-webkit-mask:linear-gradient(#000 calc(100% - 24px),transparent);mask:linear-gradient(#000 calc(100% - 24px),transparent);padding-bottom:20px}
+.file{display:grid;grid-template-columns:auto 1fr auto;gap:.85rem;align-items:center;padding:.75rem .9rem;border:1px solid var(--night-rule);border-radius:8px;background:rgba(241,235,221,.03);text-decoration:none;color:inherit;animation:fileIn .5s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*45ms);transition:background .25s,border-color .25s,transform .25s cubic-bezier(.22,1,.36,1)}
+a.file:hover,a.file:focus-visible{background:rgba(240,215,166,.08);border-color:rgba(240,215,166,.5);transform:translateX(3px)}
+@keyframes fileIn{from{opacity:0;transform:translateY(8px)}}
+.file .fi{font-family:var(--mono);font-size:.68rem;color:var(--brass-2);min-width:1.6em}
+.file b{display:block;font-family:var(--serif);font-weight:400;font-size:1.04rem;color:var(--night-text);line-height:1.2}
+.file small{display:block;font-size:.78rem;color:var(--night-muted);margin-top:.15rem;line-height:1.4}
+.file .go{display:flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.64rem;letter-spacing:.04em;color:var(--night-muted);white-space:nowrap}
+.file .go i{font-style:normal;color:var(--brass-2);transition:transform .25s cubic-bezier(.22,1,.36,1)}
+a.file:hover .go i{transform:translate(2px,-2px)}
+.dos-nav{display:flex;align-items:center;gap:.75rem;padding-top:1rem;border-top:1px solid var(--night-rule)}
+.dos-nav button{width:42px;height:42px;flex:none;border-radius:50%;border:1px solid var(--night-rule);background:transparent;color:var(--night-text);cursor:pointer;font-size:1rem;transition:background .25s,border-color .25s,color .25s,transform .15s}
 .dos-nav button:hover{background:var(--night-text);color:var(--night);border-color:var(--night-text)}
 .dos-nav button:active{transform:scale(.94)}
-.dos-dots{flex:1;display:flex;gap:6px;justify-content:center}
-.dos-dots i{height:3px;flex:1;max-width:28px;border-radius:3px;background:var(--night-rule);transition:background .4s}
-.dos-dots i.on{background:var(--brass-2)}
-.dos-dots i.prog{background:linear-gradient(90deg,var(--brass-2) var(--t,0%),var(--night-rule) var(--t,0%))}
-@media (max-width:960px){.ars-body,.ars-head{grid-template-columns:1fr}.wheel{max-width:460px}.dossier{min-height:0}}
-@media (max-width:560px){.file{grid-template-columns:auto 1fr}.file .tag{display:none}}
+.dos-all{flex:1;text-align:center;text-decoration:none;font-size:.88rem;color:var(--night-text);padding:.7rem 1rem;border-radius:99px;background:rgba(240,215,166,.1);border:1px solid rgba(240,215,166,.3);transition:background .25s,color .25s}
+.dos-all:hover{background:var(--brass-2);color:#0F2A23}
+.dos-dots{display:flex;gap:5px;justify-content:center;margin-top:.9rem}
+.dos-dots i{height:3px;width:22px;border-radius:3px;background:var(--night-rule);overflow:hidden;position:relative}
+.dos-dots i.on{background:rgba(240,215,166,.35)}
+.dos-dots i.on::after{content:"";position:absolute;inset:0;background:var(--brass-2);transform-origin:left;animation:dotFill var(--auto,0s) linear forwards}
+.dos-dots.paused i.on::after{animation:none}
+@keyframes dotFill{from{transform:scaleX(0)}}
+@media (max-width:960px){.ars-body,.ars-head{grid-template-columns:1fr}.wheel{max-width:440px}}
+@media (max-width:560px){.dos-files{height:300px}.file{grid-template-columns:auto 1fr}.file .go span{display:none}.file .go{grid-column:2;justify-self:start}}
+/* ---------- Aftermath backdrop ---------- */
+.aftermath{padding-bottom:clamp(9rem,16vw,15rem)}
+.aftermath::after{background:url(assets/topo.svg) center/cover no-repeat;opacity:.5;-webkit-mask:linear-gradient(180deg,#000 0%,rgba(0,0,0,.55) 45%,#000 80%,transparent 100%);mask:linear-gradient(180deg,#000 0%,rgba(0,0,0,.55) 45%,#000 80%,transparent 100%)}
+.aftermath .grain{position:absolute;inset:0;background:url(assets/grain.svg);opacity:.07;mix-blend-mode:overlay;pointer-events:none}
+.aftermath .ridge{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(90px,14vw,210px);display:block;pointer-events:none;z-index:1}
+.aftermath .glowline{position:absolute;left:50%;top:0;width:min(900px,90%);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(240,215,166,.6),transparent)}
 
+#expertise,#credentials{content-visibility:auto;contain-intrinsic-size:auto 900px}
 /* ---------- Motion ---------- */
 .js [data-reveal]{opacity:0;transform:translateY(28px);filter:blur(6px);transition:opacity .9s var(--ease),transform 1.1s var(--ease),filter .9s var(--ease);transition-delay:var(--d,0s)}
 .js [data-reveal].in{opacity:1;transform:none;filter:none}
@@ -514,8 +521,8 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
     <div class="portrait">
       <figure>
         <picture>
-          <source srcset="assets/sudin.webp" type="image/webp">
-          <img src="assets/sudin.jpg" width="960" height="1200" alt="Portrait of Sudin Neupane in a light grey jacket" fetchpriority="high">
+          <source srcset="assets/sudin-520.webp 520w, assets/sudin.webp 960w" sizes="(max-width:860px) 92vw, 440px" type="image/webp">
+          <img src="assets/sudin.jpg" srcset="assets/sudin-520.jpg 520w, assets/sudin.jpg 960w" sizes="(max-width:860px) 92vw, 440px" decoding="async" width="960" height="1200" alt="Portrait of Sudin Neupane in a light grey jacket" fetchpriority="high">
         </picture>
       </figure>
       <span class="frame" aria-hidden="true"></span>
@@ -635,6 +642,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
 
 <!-- THE FINANCE AFTERMATH -->
 <section class="sec aftermath" id="aftermath">
+  <span class="grain" aria-hidden="true"></span><span class="glowline" aria-hidden="true"></span>
   <div class="wrap">
     <div class="am-top">
       <div class="am-intro">
@@ -667,37 +675,48 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
     <div class="arsenal" id="arsenal">
       <div class="ars-head">
         <h3 data-split>The research <em>arsenal.</em></h3>
-        <p data-reveal style="--d:.08s">Every method, every file. Hover or select a segment to open the companies and cases behind it. Use the arrow keys to cycle.</p>
+        <p data-reveal style="--d:.08s">Every method, every file. Select a segment to open the companies and cases behind it, then open any report on The Finance Aftermath. Arrow keys cycle.</p>
       </div>
       <div class="ars-body">
         <div class="wheel" data-reveal>
-          <svg viewBox="-270 -270 540 540" id="wheelSvg" role="group" aria-label="Research methods wheel">
+          <svg viewBox="-280 -280 560 560" id="wheelSvg" role="group" aria-label="Research methods wheel">
             <defs>
-              <linearGradient id="wSel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6C893"/><stop offset="1" stop-color="#B8894A"/></linearGradient>
-              <radialGradient id="wHub" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#1B4236"/><stop offset="1" stop-color="#0D241E"/></radialGradient>
+              <linearGradient id="wSel" x1="0" y1="-1" x2="0" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#F0D7A6"/><stop offset="1" stop-color="#B8894A"/></linearGradient>
+              <radialGradient id="wHub" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#1E4A3C"/><stop offset="1" stop-color="#0B211B"/></radialGradient>
+              <radialGradient id="wGlow" r="50%"><stop offset=".55" stop-color="#D8B27A" stop-opacity=".0"/><stop offset=".78" stop-color="#D8B27A" stop-opacity=".10"/><stop offset="1" stop-color="#D8B27A" stop-opacity="0"/></radialGradient>
             </defs>
-            <g class="w-ticks" id="wTicks"></g>
-            <circle class="w-orbit" r="246" fill="none"/>
+            <circle r="275" fill="url(#wGlow)"/>
+            <g id="wTicks"></g>
+            <circle class="w-orbit" r="248" fill="none"/>
             <g id="wSegs"></g>
-            <g id="wPtr" class="w-ptr"><path id="wPtrArc" fill="none" stroke="#E6C893" stroke-width="3" stroke-linecap="round"/><path d="M0 -262 L-7 -274 L7 -274 Z" fill="#E6C893"/></g>
-            <circle r="108" fill="url(#wHub)" stroke="rgba(241,235,221,.14)"/>
-            <circle r="96" fill="none" stroke="rgba(241,235,221,.07)" stroke-dasharray="2 5"/>
-            <foreignObject x="-92" y="-78" width="184" height="156">
-              <div class="hub" xmlns="http://www.w3.org/1999/xhtml">
-                <span class="hub-code" id="hubCode">KYC</span>
-                <span class="hub-num" id="hubNum">10</span>
-                <span class="hub-title" id="hubTitle">Know-Your-Company</span>
-              </div>
-            </foreignObject>
+            <g id="wPtr" class="w-ptr">
+              <path id="wSelArc" fill="url(#wSel)"/>
+              <path id="wPtrArc" fill="none" stroke="#F0D7A6" stroke-width="3" stroke-linecap="round"/>
+              <path d="M0 -258 L-7 -270 L7 -270 Z" fill="#F0D7A6"/>
+            </g>
+            <g id="wLabels"></g>
+            <circle r="108" fill="url(#wHub)" stroke="rgba(241,235,221,.16)"/>
+            <circle r="96" fill="none" stroke="rgba(216,178,122,.25)" stroke-dasharray="1 5"/>
+            <g id="hubText" class="hub">
+              <text id="hubCode" y="-36" class="hub-code">KYC</text>
+              <text id="hubNum" y="14" class="hub-num">10</text>
+              <text id="hubTitle" y="44" class="hub-title">Know-Your-Company</text>
+            </g>
           </svg>
         </div>
-        <div class="dossier" id="dossier" aria-live="polite">
-          <div class="dos-top"><span class="dos-code" id="dCode">KYC</span><span class="dos-idx num" id="dIdx">01 / 08</span></div>
-          <h4 id="dTitle">Know-Your-Company</h4>
-          <p id="dDesc"></p>
-          <div class="dos-chips" id="dChips"></div>
-          <div class="dos-files" id="dFiles"></div>
-          <div class="dos-nav"><button type="button" id="dPrev" aria-label="Previous method">←</button><div class="dos-dots" id="dDots"></div><button type="button" id="dNext" aria-label="Next method">→</button></div>
+        <div class="dossier" id="dossier">
+          <div class="dos-body" id="dosBody" aria-live="polite">
+            <div class="dos-top"><span class="dos-code" id="dCode">KYC</span><span class="dos-idx num" id="dIdx">01 / 08</span></div>
+            <h4 id="dTitle">Know-Your-Company</h4>
+            <p id="dDesc"></p>
+            <div class="dos-files" id="dFiles"></div>
+          </div>
+          <div class="dos-nav">
+            <button type="button" id="dPrev" aria-label="Previous method">←</button>
+            <a id="dAll" class="dos-all" href="https://thefinanceaftermath.com/" target="_blank" rel="noopener">Open on TFA <span aria-hidden="true">↗</span></a>
+            <button type="button" id="dNext" aria-label="Next method">→</button>
+          </div>
+          <div class="dos-dots" id="dDots" aria-hidden="true"></div>
         </div>
       </div>
     </div>
@@ -707,6 +726,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
       <p>Research on applying AI automation to bookkeeping, bank reconciliation and client reporting in outsourced accounting, with efficiency opportunities mapped across data entry, reconciliation and month-end close for US, Canadian, Australian and UK clients.</p>
     </div>
   </div>
+  <svg class="ridge" viewBox="0 0 1600 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 99.5 L12 96.7 L25 96.3 L38 90.3 L50 86.9 L62 89.9 L75 93.1 L88 93.4 L100 90.3 L112 91.2 L125 95.6 L138 97.7 L150 98.4 L162 102.4 L175 106.1 L188 107.9 L200 107.2 L212 107.3 L225 106.3 L238 101.6 L250 98.2 L262 97.8 L275 93.3 L288 94.4 L300 95.5 L312 94.5 L325 91.1 L338 87.2 L350 78.7 L362 73.1 L375 64.1 L388 57.2 L400 50.5 L412 42.3 L425 41.6 L438 52.0 L450 57.5 L462 67.1 L475 75.3 L488 83.3 L500 93.1 L512 95.7 L525 99.4 L538 103.5 L550 106.5 L562 111.3 L575 111.8 L588 114.0 L600 113.9 L612 119.2 L625 121.9 L638 119.0 L650 119.4 L662 121.4 L675 118.8 L688 117.3 L700 111.7 L712 107.8 L725 106.8 L738 104.1 L750 98.1 L762 93.4 L775 90.8 L788 84.4 L800 82.2 L812 83.0 L825 87.3 L838 89.6 L850 93.9 L862 97.4 L875 97.2 L888 94.2 L900 95.0 L912 97.6 L925 97.2 L938 100.6 L950 105.2 L962 109.5 L975 108.6 L988 106.3 L1000 103.5 L1012 97.4 L1025 89.9 L1038 84.0 L1050 82.5 L1062 76.2 L1075 70.4 L1088 67.2 L1100 62.6 L1112 50.7 L1125 34.8 L1138 23.8 L1150 14.3 L1162 26.9 L1175 35.2 L1188 40.5 L1200 46.8 L1212 55.4 L1225 63.1 L1238 70.5 L1250 76.5 L1262 83.9 L1275 91.0 L1288 93.4 L1300 96.2 L1312 99.4 L1325 104.2 L1338 112.3 L1350 115.3 L1362 117.4 L1375 118.6 L1388 116.8 L1400 119.1 L1412 117.7 L1425 114.4 L1438 116.8 L1450 117.8 L1462 115.3 L1475 111.5 L1488 112.2 L1500 113.2 L1512 114.1 L1525 113.0 L1538 115.4 L1550 115.4 L1562 110.2 L1575 109.3 L1588 111.4 L1600 111.8 L1600 260 L0 260 Z" fill="#16382E"/><path d="M0 154.9 L12 159.1 L25 160.0 L38 163.4 L50 165.6 L62 171.4 L75 179.9 L88 183.9 L100 187.2 L112 186.6 L125 185.0 L138 181.3 L150 180.6 L162 177.9 L175 176.5 L188 177.4 L200 175.0 L212 171.4 L225 170.1 L238 165.7 L250 160.2 L262 157.2 L275 166.5 L288 177.7 L300 185.9 L312 190.9 L325 192.3 L338 198.3 L350 201.4 L362 207.4 L375 209.8 L388 215.0 L400 219.6 L412 224.6 L425 225.7 L438 228.0 L450 226.6 L462 223.2 L475 220.7 L488 217.9 L500 217.5 L512 215.2 L525 214.3 L538 216.1 L550 217.1 L562 218.2 L575 218.1 L588 221.4 L600 225.9 L612 224.7 L625 224.5 L638 222.8 L650 220.4 L662 214.4 L675 211.0 L688 205.9 L700 197.0 L712 192.8 L725 185.9 L738 176.4 L750 170.0 L762 166.1 L775 162.8 L788 157.1 L800 150.5 L812 140.4 L825 128.3 L838 120.4 L850 109.2 L862 99.4 L875 103.1 L888 102.4 L900 102.5 L912 106.5 L925 113.0 L938 116.9 L950 118.6 L962 124.1 L975 126.6 L988 126.5 L1000 129.3 L1012 132.9 L1025 135.3 L1038 140.3 L1050 141.8 L1062 147.6 L1075 149.7 L1088 154.1 L1100 157.2 L1112 152.5 L1125 150.2 L1138 146.4 L1150 145.7 L1162 143.5 L1175 140.0 L1188 141.3 L1200 139.1 L1212 138.7 L1225 138.7 L1238 136.2 L1250 134.9 L1262 130.4 L1275 123.2 L1288 115.8 L1300 108.4 L1312 104.9 L1325 98.1 L1338 93.9 L1350 92.6 L1362 89.5 L1375 83.7 L1388 77.6 L1400 73.8 L1412 72.4 L1425 74.4 L1438 83.2 L1450 94.5 L1462 100.1 L1475 108.0 L1488 116.0 L1500 121.2 L1512 128.1 L1525 131.1 L1538 137.1 L1550 140.2 L1562 146.8 L1575 153.3 L1588 155.8 L1600 157.9 L1600 260 L0 260 Z" fill="#123128"/><path d="M0 154.9 L12 159.1 L25 160.0 L38 163.4 L50 165.6 L62 171.4 L75 179.9 L88 183.9 L100 187.2 L112 186.6 L125 185.0 L138 181.3 L150 180.6 L162 177.9 L175 176.5 L188 177.4 L200 175.0 L212 171.4 L225 170.1 L238 165.7 L250 160.2 L262 157.2 L275 166.5 L288 177.7 L300 185.9 L312 190.9 L325 192.3 L338 198.3 L350 201.4 L362 207.4 L375 209.8 L388 215.0 L400 219.6 L412 224.6 L425 225.7 L438 228.0 L450 226.6 L462 223.2 L475 220.7 L488 217.9 L500 217.5 L512 215.2 L525 214.3 L538 216.1 L550 217.1 L562 218.2 L575 218.1 L588 221.4 L600 225.9 L612 224.7 L625 224.5 L638 222.8 L650 220.4 L662 214.4 L675 211.0 L688 205.9 L700 197.0 L712 192.8 L725 185.9 L738 176.4 L750 170.0 L762 166.1 L775 162.8 L788 157.1 L800 150.5 L812 140.4 L825 128.3 L838 120.4 L850 109.2 L862 99.4 L875 103.1 L888 102.4 L900 102.5 L912 106.5 L925 113.0 L938 116.9 L950 118.6 L962 124.1 L975 126.6 L988 126.5 L1000 129.3 L1012 132.9 L1025 135.3 L1038 140.3 L1050 141.8 L1062 147.6 L1075 149.7 L1088 154.1 L1100 157.2 L1112 152.5 L1125 150.2 L1138 146.4 L1150 145.7 L1162 143.5 L1175 140.0 L1188 141.3 L1200 139.1 L1212 138.7 L1225 138.7 L1238 136.2 L1250 134.9 L1262 130.4 L1275 123.2 L1288 115.8 L1300 108.4 L1312 104.9 L1325 98.1 L1338 93.9 L1350 92.6 L1362 89.5 L1375 83.7 L1388 77.6 L1400 73.8 L1412 72.4 L1425 74.4 L1438 83.2 L1450 94.5 L1462 100.1 L1475 108.0 L1488 116.0 L1500 121.2 L1512 128.1 L1525 131.1 L1538 137.1 L1550 140.2 L1562 146.8 L1575 153.3 L1588 155.8 L1600 157.9" fill="none" stroke="#D8B27A" stroke-opacity=".35" stroke-width="1.2" vector-effect="non-scaling-stroke"/><path d="M0 203.5 L12 202.2 L25 200.6 L38 201.8 L50 202.4 L62 198.3 L75 194.8 L88 194.2 L100 192.4 L112 190.5 L125 190.5 L138 187.6 L150 186.2 L162 183.8 L175 181.5 L188 182.5 L200 181.1 L212 183.9 L225 185.2 L238 186.8 L250 190.7 L262 191.5 L275 191.2 L288 193.3 L300 194.1 L312 193.2 L325 193.6 L338 194.8 L350 197.4 L362 198.1 L375 196.7 L388 196.3 L400 197.3 L412 193.8 L425 190.0 L438 185.4 L450 183.2 L462 182.7 L475 179.6 L488 176.8 L500 176.1 L512 170.0 L525 163.2 L538 159.8 L550 153.9 L562 145.3 L575 139.2 L588 132.1 L600 127.3 L612 126.2 L625 125.1 L638 127.3 L650 127.0 L662 128.8 L675 131.0 L688 133.6 L700 135.3 L712 133.5 L725 133.4 L738 132.1 L750 130.0 L762 130.6 L775 133.5 L788 132.5 L800 130.9 L812 134.1 L825 139.1 L838 140.6 L850 140.5 L862 139.6 L875 139.9 L888 137.2 L900 133.9 L912 133.6 L925 132.4 L938 132.7 L950 132.5 L962 134.4 L975 138.6 L988 139.6 L1000 141.5 L1012 144.6 L1025 148.3 L1038 153.1 L1050 154.8 L1062 155.7 L1075 159.0 L1088 161.2 L1100 161.5 L1112 159.3 L1125 158.6 L1138 157.1 L1150 155.8 L1162 153.3 L1175 152.9 L1188 152.6 L1200 151.4 L1212 148.9 L1225 144.5 L1238 139.3 L1250 134.0 L1262 139.2 L1275 145.6 L1288 150.7 L1300 154.4 L1312 156.5 L1325 155.9 L1338 157.7 L1350 159.9 L1362 162.0 L1375 161.9 L1388 163.0 L1400 164.6 L1412 168.0 L1425 172.5 L1438 172.9 L1450 175.6 L1462 179.9 L1475 185.5 L1488 188.6 L1500 189.3 L1512 190.9 L1525 195.3 L1538 196.4 L1550 200.1 L1562 198.9 L1575 198.4 L1588 199.5 L1600 199.9 L1600 260 L0 260 Z" fill="#F5F2EB"/></svg>
 </section>
 
 <!-- VALUATION DESK -->
@@ -1025,74 +1045,110 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
   // ---------- Research arsenal wheel
   (function(){
     var svg=d.getElementById('wheelSvg'); if(!svg)return;
+    var T='https://thefinanceaftermath.com';
     var DATA=[
-      {code:'KYC',num:'10',title:'Know-Your-Company',desc:'Investigations into who really owns and controls a listed company, who it trades with, and whether its earnings are what they seem.',chips:['Ownership & control','Related parties','Earnings quality'],files:[['Nabil Bank','Commercial banking','BANK'],['Ncell','Telecom: ownership and control','TELECOM'],['Surya Nepal','Ownership, related parties, earnings','FMCG']],more:'+ 7 further investigations'},
-      {code:'FRAUD',num:'4',title:'Fraud Files',desc:'Forensic reconstructions of how money moved and where the controls failed, traced back to primary records.',chips:['Money-trail reconstruction','Control failures','Primary filings'],files:[['Bhatta-Agrawal case','Rs 2,780 crore money trail reconstructed','FORENSIC']],more:'+ 3 further Fraud Files'},
-      {code:'DCF',num:'FCFF',title:'Discounted cash flow',desc:'Cash-flow valuation with the structure matched to the business, including finite-life models where a licence sets the horizon.',chips:['FCFF / FCFE','WACC & CAPM','Scenario weighting'],files:[['Ncell','Finite-life DCF weighted across licence outcomes','TELECOM'],['Hydropower, manufacturing, hospitality','Sector coverage on The Finance Aftermath','COVERAGE']]},
-      {code:'SOTP',num:'3',title:'Sum-of-the-parts',desc:'Groups valued segment by segment, each part on the method that fits it, then reconciled to the whole.',chips:['Segment valuation','Holding structures','Peer screening'],files:[['Chilime Hydropower','Hydropower and subsidiaries','HYDRO'],['Bottlers Nepal','Beverages','FMCG'],['Rastriya Beema','Insurance','INSURANCE']]},
-      {code:'RI',num:'ROE',title:'Residual income & reverse DCF',desc:'Banks and insurers valued on book value and the spread of ROE over cost of equity. Reverse DCF tests the ROE and EBITDA a market price implies.',chips:['Residual income','Price-implied ROE','NPL, CAR & ROE'],files:[['Commercial banks','Residual income, NPL and capital adequacy','BANKING'],['Insurers','Claims and reinsurance analysis','INSURANCE'],['Reverse DCF','Price-implied ROE and EBITDA','METHOD']]},
-      {code:'EVENT',num:'2026',title:'Event studies',desc:'When something happens to a company, the analysis prices it: the impact on cash flows, on value, and on what the market already reflects.',chips:['Event-driven analysis','Impact on value','Case studies'],files:[['2026 Bhotekoshi flood','Priced the impact on hydropower','HYDRO'],['Upper Tamakoshi','Hydropower case study','HYDRO']]},
-      {code:'DEALS',num:'14',title:'Investment & feasibility',desc:'Investment reports and feasibility studies for capital decisions, with every figure traced to a primary filing and independently audited.',chips:['PE & VC investors','Feasibility & break-even','Comparable screening'],files:[['Agrifood investment report','14-sheet model for PE and VC investors','PE / VC'],['Real-estate & hospitality feasibility','Sum-of-the-parts architecture, NB Group','FEASIBILITY']]},
-      {code:'FP&A',num:'50+',title:'Financial models',desc:'Driver-based models built end to end, from assumption design and driver logic through consolidation and sensitivity analysis.',chips:['Three-statement','Sensitivity grids','Consolidation'],files:[['Hospitality, education, telecom, real estate','50+ models across NB Group mandates','MODELS'],['Share & loan pledge pipeline','Live Excel-to-Tableau margin-call alerts','RISK'],['In-house ERP & booking platform','Integrated with central management system','SYSTEMS']]}
+      {code:'KYC',num:'10',short:'Know-Your-Company',title:'Know-Your-Company',all:'/kyc',desc:'Who really owns and controls a listed company, who it trades with, and whether its earnings are what they seem.',files:[
+        ['Surya Nepal','Who owns it?','FMCG','/kyc/surya-nepal'],['Dabur Nepal','Who buys the factory’s output?','FMCG','/kyc/dabur-nepal'],['Bottlers Nepal','One Coke, two tickers, one offshore sale','BEVERAGES','/kyc/bottlers-nepal'],['Shivam Cements','Two profits, one ticker','CEMENT','/kyc/shivam-cements'],['Salt Trading Corporation','Salt earns the money, interest takes most of it','TRADING','/kyc/salt-trading-corporation'],['Kumari Bank','A record profit built on provisions','BANKING','/kyc/kumari-bank'],['Chilime Hydropower','One power plant, five companies','HYDRO','/kyc/chilime-hydropower'],['Ncell','Who owns it, and what happens when the licence ends in 2029','TELECOM','/kyc/ncell'],['Nabil Bank','Bought with shares, audited down four years running','BANKING','/kyc/nabil-bank'],['Reliance Spinning Mills','Rs 1,000 crore of sales, Rs 40 crore of profit','TEXTILES','/kyc/reliance-spinning-mills']]},
+      {code:'FRAUD',num:'4',short:'Fraud Files',title:'Fraud Files',all:'/fraud-files',desc:'Forensic reconstructions of how money moved and where the controls failed, traced back to primary records.',files:[
+        ['Following Rs 27.8 billion','Bhatta-Agrawal: loans, land, an insurer and shares','FILE 01','/fraud-files/following-rs27-billion'],['Gatisheel Cooperative','The 20% promise behind a Rs 244 crore case','FILE 02','/fraud-files/gatisheel-cooperative'],['The gold that disappeared','What the evidence shows in the airport vape-gold case','FILE 03','/fraud-files/the-gold-that-disappeared'],['The visa that never existed','Inside the fake Bhutanese refugee case','FILE 04','/fraud-files/the-visa-that-never-existed']]},
+      {code:'DCF',num:'4',short:'Cash-flow valuation',title:'Discounted cash flow',all:'/library',desc:'FCFF valuation matched to the business, including a finite-life model where a licence sets the horizon.',files:[
+        ['Ncell','About Rs 1,704 crore, not Rs 14,800 crore, once the 2029 licence is weighed','TELECOM','/valuation/ncell-intrinsic-value'],['Bottlers Nepal Terai','Rs 11,888 sits just above what its cash flows support','BEVERAGES','/valuation/bnt-intrinsic-value'],['Salt Trading Corporation','Priced at 6.9 times what its cash flows support','TRADING','/valuation/stc-intrinsic-value'],['Reliance Spinning Mills','Priced at 15.2 times what its cash flows support','TEXTILES','/valuation/rsml-intrinsic-value']]},
+      {code:'SOTP',num:'3',short:'Sum-of-the-parts',title:'Sum-of-the-parts',all:'/library',desc:'Groups valued part by part, each on the method that fits it, then added up and set against the price.',files:[
+        ['Chilime Hydropower','Parts support about Rs 112 a share; the market pays Rs 336.70','HYDRO','/valuation/chcl-intrinsic-value'],['Bottlers Nepal','Costs twice the sum of its parts','BEVERAGES','/valuation/bnl-bnt-coca-cola-nepal'],['Rastriya Beema','Base value Rs 4,158 a share against a Rs 14,000 price','INSURANCE','/valuation/rbcl-intrinsic-value']]},
+      {code:'RI',num:'3',short:'Residual income',title:'Residual income',all:'/library',desc:'Banks valued on book value and the spread of return on equity over its cost, with reverse DCF testing what the price implies.',files:[
+        ['Nabil Bank','Priced at 1.65 times our residual income base','BANKING','/valuation/nabil-intrinsic-value'],['Nepal Bank','Priced at 2.05 times our residual income base','BANKING','/valuation/nbl-intrinsic-value'],['Kumari Bank','Priced at 1.27 times our residual income base','BANKING','/valuation/kbl-intrinsic-value']]},
+      {code:'EVENT',num:'8',short:'Event studies',title:'Event studies',all:'/library',desc:'When something happens to a company, the analysis prices it: the hit to cash flows, to value, and what the market already reflects.',files:[
+        ['Hydropower after the flood','Six stocks hurt; the sector was already expensive','HYDRO','/valuation/nepse-hydropower-flood-outlook'],['Rasuwagadhi Hydropower','Destroyed twice in 13.5 months; debt above market value','HYDRO','/valuation/rhpl-flood-debt-and-the-price-of-hope'],['Sanima GIC','The flood costs about Rs 4 a share','INSURANCE','/valuation/sgic-flood-claims'],['Himalayan Everest Insurance','The flood costs about Rs 5 a share','INSURANCE','/valuation/hei-flood-claims'],['The 2024 flood, revisited','What it really cost, and what 2026 is priced at','CASE STUDY','/valuation/sep2024-flood-case-study'],['Taragaon Regency fire','Priced at 7.1 times our going-concern base; the gap is land','HOTELS','/valuation/trh-regency-fire-valuation'],['Upper Tamakoshi','Four shocks, one power plant: what surviving cost','HYDRO','/post/upper-tamakoshi-cost-of-survival'],['Dashain and liquidity','The index rises into Dashain; this year the rise is missing','MARKET','/valuation/dashain-liquidity-nepse']]},
+      {code:'DEALS',num:'4',short:'Business analysis',title:'Investment & feasibility',all:'/business-analysis',desc:'Investment reports and feasibility studies for capital decisions, every figure traced to a primary source.',files:[
+        ['Agrifood investment report','14-sheet model for PE and VC investors','PE / VC','/business-analysis'],['The Chiya Cafe trap','Why a busy Kathmandu tea shop can still lose money','FEASIBILITY','/post/chiya-cafe-trap-kathmandu'],['Fashion business on Rs 50,000','Feasibility and market guide','FEASIBILITY','/post/online-fashion-business-nepal-first-50000'],['Real-estate & hospitality','Sum-of-the-parts feasibility for NB Group','NB GROUP',null]]},
+      {code:'FP&A',num:'50+',short:'Financial models',title:'Financial models',all:null,desc:'Driver-based models built end to end at NB Group, from assumption design through consolidation and sensitivity analysis.',files:[
+        ['Hospitality, education, telecom, real estate','50+ models across NB Group mandates','MODELS',null],['Share & loan pledge pipeline','Live Excel-to-Tableau margin-call alerts','RISK',null],['In-house ERP & booking platform','Integrated with the central management system','SYSTEMS',null],['Nine-way ledger reconciliation','Multi-thousand-line working papers to zero variance','CONTROL',null]]}
     ];
-    var ns='http://www.w3.org/2000/svg',N=DATA.length,step=360/N,R0=120,R1=232,GAP=1.4;
-    function P(r,a){a=a*Math.PI/180;return [(r*Math.sin(a)).toFixed(2),(-r*Math.cos(a)).toFixed(2)]}
-    function arc(a0,a1,r0,r1){var A=P(r1,a0),B=P(r1,a1),C=P(r0,a1),D=P(r0,a0);return 'M'+A+' A'+r1+' '+r1+' 0 0 1 '+B+' L'+C+' A'+r0+' '+r0+' 0 0 0 '+D+' Z'}
-    // ticks
+    var ns='http://www.w3.org/2000/svg',N=DATA.length,step=360/N,R0=118,R1=232,GAP=1.3;
+    function P(r,a){a=a*Math.PI/180;return (r*Math.sin(a)).toFixed(2)+' '+(-r*Math.cos(a)).toFixed(2)}
+    function arc(a0,a1,r0,r1){return 'M'+P(r1,a0)+' A'+r1+' '+r1+' 0 0 1 '+P(r1,a1)+' L'+P(r0,a1)+' A'+r0+' '+r0+' 0 0 0 '+P(r0,a0)+' Z'}
+    function el(t,a){var e=d.createElementNS(ns,t);for(var k in a)e.setAttribute(k,a[k]);return e}
     var tg=d.getElementById('wTicks');
-    for(var t=0;t<120;t++){var a=t*3,big=t%15===0,p0=P(252,a),p1=P(big?264:257,a),l=d.createElementNS(ns,'line');l.setAttribute('x1',p0[0]);l.setAttribute('y1',p0[1]);l.setAttribute('x2',p1[0]);l.setAttribute('y2',p1[1]);if(big)l.setAttribute('class','lg');tg.appendChild(l)}
-    if(!reduce){var an=d.createElementNS(ns,'animateTransform');an.setAttribute('attributeName','transform');an.setAttribute('type','rotate');an.setAttribute('from','0 0 0');an.setAttribute('to','-360 0 0');an.setAttribute('dur','140s');an.setAttribute('repeatCount','indefinite');tg.appendChild(an)}
-    var segs=d.getElementById('wSegs'),els=[];
+    for(var t=0;t<120;t++){var a=t*3,big=t%15===0,p0=P(252,a).split(' '),p1=P(big?264:257,a).split(' ');tg.appendChild(el('line',{x1:p0[0],y1:p0[1],x2:p1[0],y2:p1[1],'class':big?'lg':''}))}
+    if(!reduce)tg.appendChild(el('animateTransform',{attributeName:'transform',type:'rotate',from:'0 0 0',to:'-360 0 0',dur:'160s',repeatCount:'indefinite'}));
+    var segG=d.getElementById('wSegs'),labG=d.getElementById('wLabels'),segs=[],labs=[];
     DATA.forEach(function(it,i){
-      var a0=i*step-step/2+GAP,a1=i*step+step/2-GAP,mid=i*step,g=d.createElementNS(ns,'g');
-      g.setAttribute('class','seg-g');g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',it.title);
-      var off=P(9,mid);g.style.setProperty('--dx',off[0]+'px');g.style.setProperty('--dy',off[1]+'px');
-      var path=d.createElementNS(ns,'path');path.setAttribute('d',arc(a0,a1,R0,R1));g.appendChild(path);
-      var lp=P(176,mid),tx=d.createElementNS(ns,'text');tx.setAttribute('class','s-code');tx.setAttribute('x',lp[0]);tx.setAttribute('y',+lp[1]-2);tx.textContent=it.code;g.appendChild(tx);
-      var cn=d.createElementNS(ns,'text');cn.setAttribute('class','s-cnt');cn.setAttribute('x',lp[0]);cn.setAttribute('y',+lp[1]+15);cn.textContent=it.num;g.appendChild(cn);
-      g.addEventListener('mouseenter',function(){preview(i)});
-      g.addEventListener('mouseleave',function(){preview(sel)});
-      g.addEventListener('click',function(){stopAuto();select(i)});
-      g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();stopAuto();select(i)}});
-      segs.appendChild(g);els.push(g);
+      var mid=i*step,p=el('path',{d:arc(mid-step/2+GAP,mid+step/2-GAP,R0,R1),'class':'seg-p',tabindex:'0',role:'button','aria-label':it.title});
+      p.addEventListener('pointerenter',function(){hover(i)});
+      p.addEventListener('click',function(){stopAuto();select(i)});
+      p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();stopAuto();select(i)}});
+      p.addEventListener('focus',function(){hover(i)});
+      segG.appendChild(p);segs.push(p);
+      var lp=P(175,mid).split(' '),g=el('g',{'class':'lab'});
+      var c=el('text',{'class':'s-code',x:lp[0],y:+lp[1]-2});c.textContent=it.code;g.appendChild(c);
+      var n=el('text',{'class':'s-cnt',x:lp[0],y:+lp[1]+15});n.textContent=it.num;g.appendChild(n);
+      labG.appendChild(g);labs.push(g);
     });
+    segG.addEventListener('pointerleave',function(){hover(-1)});
+    d.getElementById('wSelArc').setAttribute('d',arc(-step/2+GAP,step/2-GAP,R0-3,R1+5));
     d.getElementById('wPtrArc').setAttribute('d','M'+P(244,-step/2+GAP)+' A244 244 0 0 1 '+P(244,step/2-GAP));
-    var ptr=d.getElementById('wPtr'),rot=0,sel=-1,hub=svg.querySelector('.hub'),hubShown=-1;
-    function preview(i){
-      if(i===hubShown)return;hubShown=i;hub.classList.add('swap');
-      setTimeout(function(){var it=DATA[i];d.getElementById('hubCode').textContent=it.code;d.getElementById('hubNum').textContent=it.num;d.getElementById('hubTitle').textContent=it.title;hub.classList.remove('swap')},reduce?0:160);
+    var ptr=d.getElementById('wPtr'),rot=0,sel=-1,hov=-1,hubShown=-1,hubG=d.getElementById('hubText');
+    var hC=d.getElementById('hubCode'),hN=d.getElementById('hubNum'),hT=d.getElementById('hubTitle');
+    var ease='cubic-bezier(.22,1,.36,1)';
+    function hub(i){
+      if(i===hubShown)return;hubShown=i;var it=DATA[i];
+      hC.textContent=it.code;hN.textContent=it.num;hT.textContent=it.short;
+      if(!reduce&&hubG.animate)hubG.animate([{opacity:0,transform:'translateY(5px)'},{opacity:1,transform:'translateY(0)'}],{duration:320,easing:ease});
+    }
+    function hover(i){
+      if(hov>=0)segs[hov].classList.remove('hov');hov=i;
+      if(i>=0){segs[i].classList.add('hov');hub(i)}else if(sel>=0)hub(sel);
     }
     var dots=d.getElementById('dDots');DATA.forEach(function(){dots.appendChild(d.createElement('i'))});
-    var dotEls=[].slice.call(dots.children),dos=d.getElementById('dossier');
-    function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-    function select(i){
-      i=(i+N)%N;if(i===sel)return;
-      var target=i*step,diff=((target-rot)%360+540)%360-180;rot+=diff;ptr.style.transform='rotate('+rot+'deg)';
-      sel=i;els.forEach(function(g,k){g.classList.toggle('on',k===i);g.setAttribute('aria-pressed',k===i)});
-      preview(i);var it=DATA[i];
-      d.getElementById('dCode').textContent=it.code;d.getElementById('dIdx').textContent=String(i+1).padStart(2,'0')+' / '+String(N).padStart(2,'0');
+    var dotEls=[].slice.call(dots.children),body=d.getElementById('dosBody');
+    function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+    function fill(i){
+      var it=DATA[i];
+      d.getElementById('dCode').textContent=it.code;
+      d.getElementById('dIdx').textContent=String(i+1).padStart(2,'0')+' / '+String(N).padStart(2,'0');
       d.getElementById('dTitle').textContent=it.title;d.getElementById('dDesc').textContent=it.desc;
-      d.getElementById('dChips').innerHTML=it.chips.map(function(c){return '<span>'+esc(c)+'</span>'}).join('');
-      var h=it.files.map(function(f,k){return '<div class="file" style="--i:'+k+'"><span class="fi">'+String(k+1).padStart(2,'0')+'</span><div><b>'+esc(f[0])+'</b><small>'+esc(f[1])+'</small></div><span class="tag">'+f[2]+'</span></div>'}).join('');
-      if(it.more)h+='<div class="file" style="--i:'+it.files.length+';border-style:dashed"><span class="fi">··</span><div><small>'+esc(it.more)+'</small></div></div>';
-      d.getElementById('dFiles').innerHTML=h;
-      dotEls.forEach(function(o,k){o.className=k===i?'on':''});
-      dos.style.setProperty('--k',0);requestAnimationFrame(function(){requestAnimationFrame(function(){dos.style.setProperty('--k',1)})});
+      var files=d.getElementById('dFiles');
+      files.innerHTML=it.files.map(function(f,k){
+        var inner='<span class="fi">'+String(k+1).padStart(2,'0')+'</span><div><b>'+esc(f[0])+'</b><small>'+esc(f[1])+'</small></div><span class="go"><span>'+esc(f[2])+'</span>'+(f[3]?'<i>↗</i>':'')+'</span>';
+        return f[3]?'<a class="file" style="--i:'+k+'" href="'+T+f[3]+'" target="_blank" rel="noopener">'+inner+'</a>':'<div class="file" style="--i:'+k+'">'+inner+'</div>';
+      }).join('');
+      files.scrollTop=0;
+      var all=d.getElementById('dAll');
+      if(it.all){all.href=T+it.all;all.style.visibility='visible'}else all.style.visibility='hidden';
+    }
+    var swapT=null;
+    function select(i,instant){
+      i=(i+N)%N;if(i===sel)return;
+      var diff=((i*step-rot)%360+540)%360-180;rot+=diff;ptr.style.transform='rotate('+rot+'deg)';
+      if(sel>=0)labs[sel].classList.remove('on');labs[i].classList.add('on');
+      segs.forEach(function(p,k){p.setAttribute('aria-pressed',k===i)});
+      sel=i;hub(i);
+      dotEls.forEach(function(o,k){o.className='';if(k===i){void o.offsetWidth;o.className='on'}});
+      clearTimeout(swapT);
+      if(instant||reduce||!body.animate){fill(i);return}
+      body.animate([{opacity:1},{opacity:0,transform:'translateY(-4px)'}],{duration:140,easing:'ease-in',fill:'forwards'});
+      swapT=setTimeout(function(){fill(i);body.animate([{opacity:0,transform:'translateY(6px)'},{opacity:1,transform:'none'}],{duration:380,easing:ease,fill:'forwards'})},140);
     }
     d.getElementById('dPrev').addEventListener('click',function(){stopAuto();select(sel-1)});
     d.getElementById('dNext').addEventListener('click',function(){stopAuto();select(sel+1)});
     svg.addEventListener('keydown',function(e){
-      if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();stopAuto();select(sel+1);els[sel].focus()}
-      if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();stopAuto();select(sel-1);els[sel].focus()}
+      var k=e.key;if(k!=='ArrowRight'&&k!=='ArrowDown'&&k!=='ArrowLeft'&&k!=='ArrowUp')return;
+      e.preventDefault();stopAuto();select(sel+((k==='ArrowRight'||k==='ArrowDown')?1:-1));segs[sel].focus();
     });
-    // Auto-cycle while in view until the visitor takes over
-    var auto=null,stopped=false;
-    function stopAuto(){stopped=true;clearInterval(auto);auto=null}
-    function startAuto(){if(stopped||auto||reduce)return;auto=setInterval(function(){select(sel+1)},3600)}
-    new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)startAuto();else{clearInterval(auto);auto=null}})},{threshold:.4}).observe(svg);
-    svg.addEventListener('pointerenter',function(){clearInterval(auto);auto=null});
-    svg.addEventListener('pointerleave',function(){startAuto()});
-    select(0);
+    // swipe on the wheel to step (touch)
+    var sx=null;svg.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+    svg.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40){stopAuto();select(sel+(dx<0?1:-1))}sx=null},{passive:true});
+    // auto-cycle while visible, until the visitor takes over
+    var AUTO=4200,auto=null,stopped=false,inView=false,hovering=false;
+    function run(){clearInterval(auto);auto=null;dots.classList.toggle('paused',stopped||!inView||hovering||reduce);
+      if(stopped||!inView||hovering||reduce)return;dots.style.setProperty('--auto',AUTO+'ms');
+      var o=dotEls[sel];o.className='';void o.offsetWidth;o.className='on';
+      auto=setInterval(function(){select(sel+1)},AUTO)}
+    function stopAuto(){stopped=true;run()}
+    new IntersectionObserver(function(es){inView=es[0].isIntersecting;run()},{threshold:.35}).observe(svg);
+    d.getElementById('arsenal').addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'){hovering=true;run()}});
+    d.getElementById('arsenal').addEventListener('pointerleave',function(e){if(e.pointerType==='mouse'){hovering=false;run()}});
+    select(0,true);
   })();
 
   // Mobile menu
